@@ -1,0 +1,12 @@
+{
+  "title": { "min": 15, "max": 65 },
+  "description": { "min": 50, "max": 170 },
+  "requireCanonical": true,
+  "requireHttpsCanonical": true,
+  "requireH1": true,
+  "requireLang": true,
+  "requireUniqueTitles": true,
+  "requireUniqueDescriptions": true,
+  "requireImageAlt": true,
+  "skipNoindex": true
+}
